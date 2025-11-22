@@ -1,0 +1,14 @@
+..\..\output\heap_4.o: ..\..\freeRTOS\portable\MemMang\heap_4.c
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\FreeRTOS.h
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\heap_4.o: ..\..\User\FreeRTOSConfig.h
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\projdefs.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\portable.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\deprecated_definitions.h
+..\..\output\heap_4.o: ..\..\freeRTOS\portable\RVDS\ARM_CM4F\portmacro.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\mpu_wrappers.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\task.h
+..\..\output\heap_4.o: ..\..\freeRTOS\include\list.h

@@ -1,0 +1,675 @@
+version: "4.1"
+name: demo407
+type: ARM
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: STARTUP
+      files:
+        - path: ../../Libaries/CMSIS/Device/ST/STM32F4xx/Source/Templates/arm/startup_stm32f40xx.s
+      folders: []
+    - name: CMSIS
+      files:
+        - path: ../../Libaries/CMSIS/Device/ST/STM32F4xx/Source/Templates/system_stm32f4xx.c
+      folders: []
+    - name: STM32F4xx_Stdperiph_Driver
+      files:
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/misc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_adc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_can.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_cec.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_crc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_cryp.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_cryp_aes.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_cryp_des.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_cryp_tdes.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dac.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dbgmcu.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dcmi.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dfsdm.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dma.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dma2d.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_dsi.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_exti.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_flash.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_flash_ramfunc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_fmc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_fmpi2c.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_fsmc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_gpio.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_hash.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_hash_md5.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_hash_sha1.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_i2c.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_iwdg.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_lptim.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_ltdc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_pwr.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_qspi.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_rcc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_rng.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_rtc.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_sai.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_sdio.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_spdifrx.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_spi.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_syscfg.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_tim.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_usart.c
+        - path: ../../Libaries/STM32F4xx_StdPeriph_Driver/src/stm32f4xx_wwdg.c
+      folders: []
+    - name: USER
+      files:
+        - path: ../../User/main.c
+        - path: ../../User/main.h
+        - path: ../../User/stm32f4xx_it.c
+        - path: ../../User/LED/bsp_led.c
+        - path: ../../User/LED/bsp_led.h
+        - path: ../../User/key/bsp_key.c
+        - path: ../../User/key/bsp_key.h
+        - path: ../../User/USART/bsp_usart.c
+        - path: ../../User/USART/bsp_usart.h
+        - path: ../../User/FSMC/bsp_fsmc.c
+        - path: ../../User/FSMC/bsp_fsmc.h
+        - path: ../../User/FreeRTOSConfig.h
+        - path: ../../User/SPI/bsp_spi.c
+        - path: ../../User/SPI/bsp_spi.h
+        - path: ../../User/IAP/bsp_iap.c
+        - path: ../../User/IAP/bsp_iap.h
+        - path: ../../User/SDIO/bsp_sdio_sd.c
+        - path: ../../User/SDIO/bsp_sdio_sd.h
+        - path: ../../User/ESP8266/bsp_esp8266.c
+        - path: ../../User/ESP8266/bsp_esp8266.h
+        - path: ../../User/RS485/bsp_rs485.c
+        - path: ../../User/RS485/bsp_rs485.h
+        - path: ../../User/CRC/bsp_crc.c
+        - path: ../../User/CRC/bsp_crc.h
+        - path: ../../User/RTC/bsp_rtc.c
+        - path: ../../User/RTC/bsp_rtc.h
+        - path: ../../User/Zigbee/bsp_zigbee.c
+        - path: ../../User/Zigbee/bsp_zigbee.h
+        - path: ../../User/LCD/bsp_ili9806g_lcd.c
+        - path: ../../User/LCD/bsp_ili9806g_lcd.h
+        - path: ../../User/fonts/fonts.c
+        - path: ../../User/I2C/bsp_i2c_ee.c
+        - path: ../../User/I2C/bsp_i2c_gpio.c
+      folders:
+        - name: APPs
+          files:
+            - path: ../../User/APPs/AppTaskTcpServer.c
+            - path: ../../User/APPs/AppTaskTcpServer.h
+            - path: ../../User/APPs/AppTaskTcpClient.c
+            - path: ../../User/APPs/AppTaskTcpClient.h
+            - path: ../../User/APPs/TaskCreat.c
+            - path: ../../User/APPs/TaskCreat.h
+            - path: ../../User/APPs/AppTask.h
+            - path: ../../User/APPs/AppTask.c
+            - path: ../../User/APPs/Application_esp8266.c
+            - path: ../../User/APPs/Application_esp8266.h
+            - path: ../../User/APPs/rs485_manager.c
+            - path: ../../User/APPs/rs485_manager.h
+            - path: ../../User/APPs/FatFs_manager.c
+            - path: ../../User/APPs/FatFs_manager.h
+            - path: ../../User/APPs/MQTT_huaweiyun.c
+            - path: ../../User/APPs/MQTT_huaweiyun.h
+            - path: ../../User/APPs/App_lvgl.c
+            - path: ../../User/APPs/App_lvgl.h
+            - path: ../../User/APPs/lvgl_ccram_mem.c
+            - path: ../../User/APPs/lvgl_ccram_mem.h
+          folders: []
+    - name: DOC
+      files: []
+      folders: []
+    - name: Hardware
+      files: []
+      folders:
+        - name: src
+          files:
+            - path: ../../Hardware/src/phy.c
+          folders: []
+        - name: inc
+          files:
+            - path: ../../Hardware/inc/phy.h
+          folders: []
+    - name: EthDriver
+      files: []
+      folders:
+        - name: src
+          files:
+            - path: ../../Libaries/STM32F4x7_ETH_Driver/src/stm32f4x7_eth.c
+          folders: []
+        - name: inc
+          files:
+            - path: ../../Libaries/STM32F4x7_ETH_Driver/inc/stm32f4x7_eth.h
+            - path: ../../Libaries/STM32F4x7_ETH_Driver/inc/stm32f4x7_eth_conf.h
+          folders: []
+    - name: FreeRTOS
+      files: []
+      folders:
+        - name: src
+          files:
+            - path: ../../freeRTOS/src/croutine.c
+            - path: ../../freeRTOS/src/event_groups.c
+            - path: ../../freeRTOS/src/list.c
+            - path: ../../freeRTOS/src/queue.c
+            - path: ../../freeRTOS/src/tasks.c
+            - path: ../../freeRTOS/src/timers.c
+          folders: []
+        - name: port
+          files:
+            - path: ../../freeRTOS/portable/MemMang/heap_4.c
+            - path: ../../freeRTOS/portable/RVDS/ARM_CM4F/port.c
+          folders: []
+    - name: Lwip
+      files: []
+      folders:
+        - name: src
+          files: []
+          folders:
+            - name: api
+              files:
+                - path: ../../LWIP/src/api/api_lib.c
+                - path: ../../LWIP/src/api/api_msg.c
+                - path: ../../LWIP/src/api/err.c
+                - path: ../../LWIP/src/api/if_api.c
+                - path: ../../LWIP/src/api/netbuf.c
+                - path: ../../LWIP/src/api/netdb.c
+                - path: ../../LWIP/src/api/netifapi.c
+                - path: ../../LWIP/src/api/sockets.c
+                - path: ../../LWIP/src/api/tcpip.c
+              folders: []
+            - name: core
+              files:
+                - path: ../../LWIP/src/core/altcp.c
+                - path: ../../LWIP/src/core/altcp_alloc.c
+                - path: ../../LWIP/src/core/altcp_tcp.c
+                - path: ../../LWIP/src/core/def.c
+                - path: ../../LWIP/src/core/dns.c
+                - path: ../../LWIP/src/core/inet_chksum.c
+                - path: ../../LWIP/src/core/init.c
+                - path: ../../LWIP/src/core/ip.c
+                - path: ../../LWIP/src/core/mem.c
+                - path: ../../LWIP/src/core/memp.c
+                - path: ../../LWIP/src/core/netif.c
+                - path: ../../LWIP/src/core/pbuf.c
+                - path: ../../LWIP/src/core/raw.c
+                - path: ../../LWIP/src/core/stats.c
+                - path: ../../LWIP/src/core/sys.c
+                - path: ../../LWIP/src/core/tcp.c
+                - path: ../../LWIP/src/core/tcp_in.c
+                - path: ../../LWIP/src/core/tcp_out.c
+                - path: ../../LWIP/src/core/timeouts.c
+                - path: ../../LWIP/src/core/udp.c
+              folders:
+                - name: ipv4
+                  files:
+                    - path: ../../LWIP/src/core/ipv4/autoip.c
+                    - path: ../../LWIP/src/core/ipv4/dhcp.c
+                    - path: ../../LWIP/src/core/ipv4/etharp.c
+                    - path: ../../LWIP/src/core/ipv4/icmp.c
+                    - path: ../../LWIP/src/core/ipv4/igmp.c
+                    - path: ../../LWIP/src/core/ipv4/ip4.c
+                    - path: ../../LWIP/src/core/ipv4/ip4_addr.c
+                    - path: ../../LWIP/src/core/ipv4/ip4_frag.c
+                  folders: []
+    - name: lwip
+      files: []
+      folders:
+        - name: src
+          files: []
+          folders:
+            - name: netif
+              files:
+                - path: ../../LWIP/src/netif/ethernet.c
+                - path: ../../LWIP/src/netif/ethernetif.c
+              folders: []
+        - name: opts
+          files:
+            - path: ../../LWIP/lwipopts.h
+          folders: []
+        - name: arch
+          files:
+            - path: ../../LWIP/arch/cc.h
+            - path: ../../LWIP/arch/perf.h
+            - path: ../../LWIP/arch/sys_arch.c
+            - path: ../../LWIP/arch/sys_arch.h
+          folders: []
+    - name: FatFs
+      files: []
+      folders:
+        - name: core
+          files:
+            - path: ../../FatFs/ff.c
+            - path: ../../FatFs/ff.h
+            - path: ../../FatFs/option/ffunicode.c
+          folders: []
+        - name: api
+          files:
+            - path: ../../FatFs/diskio.c
+            - path: ../../FatFs/diskio.h
+            - path: ../../FatFs/USER/flash_port.c
+            - path: ../../FatFs/ffsystem.c
+          folders: []
+        - name: opts
+          files:
+            - path: ../../FatFs/USER/flash_port.h
+            - path: ../../FatFs/ffconf.h
+          folders: []
+    - name: Command
+      files:
+        - path: ../../User/Command/Command.c
+        - path: ../../User/Command/Command.h
+      folders: []
+    - name: cJSON
+      files:
+        - path: ../../cJSON/cJSON.c
+        - path: ../../cJSON/cJSON.h
+      folders: []
+    - name: Lvgl
+      files: []
+      folders:
+        - name: myGUI
+          files: []
+          folders: []
+        - name: conf
+          files:
+            - path: ../../LVGL/lv_conf.h
+            - path: ../../LVGL/lvgl.h
+          folders: []
+        - name: src
+          files:
+            - path: ../../LVGL/src/core/lv_disp.c
+            - path: ../../LVGL/src/core/lv_event.c
+            - path: ../../LVGL/src/core/lv_group.c
+            - path: ../../LVGL/src/core/lv_indev.c
+            - path: ../../LVGL/src/core/lv_indev_scroll.c
+            - path: ../../LVGL/src/core/lv_obj.c
+            - path: ../../LVGL/src/core/lv_obj_class.c
+            - path: ../../LVGL/src/core/lv_obj_draw.c
+            - path: ../../LVGL/src/core/lv_obj_pos.c
+            - path: ../../LVGL/src/core/lv_obj_scroll.c
+            - path: ../../LVGL/src/core/lv_obj_style.c
+            - path: ../../LVGL/src/core/lv_obj_style_gen.c
+            - path: ../../LVGL/src/core/lv_obj_tree.c
+            - path: ../../LVGL/src/core/lv_refr.c
+            - path: ../../LVGL/src/core/lv_theme.c
+            - path: ../../LVGL/src/draw/arm2d/lv_gpu_arm2d.c
+            - path: ../../LVGL/src/draw/nxp/pxp/lv_draw_pxp.c
+            - path: ../../LVGL/src/draw/nxp/pxp/lv_draw_pxp_blend.c
+            - path: ../../LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp.c
+            - path: ../../LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp_osa.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_draw_vglite.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_draw_vglite_arc.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_draw_vglite_blend.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_draw_vglite_line.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_draw_vglite_rect.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_vglite_buf.c
+            - path: ../../LVGL/src/draw/nxp/vglite/lv_vglite_utils.c
+            - path: ../../LVGL/src/draw/renesas/lv_gpu_d2_draw_label.c
+            - path: ../../LVGL/src/draw/renesas/lv_gpu_d2_ra6m3.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_arc.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_bg.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_composite.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_img.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_label.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_layer.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_line.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_mask.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_polygon.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_rect.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_stack_blur.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_texture_cache.c
+            - path: ../../LVGL/src/draw/sdl/lv_draw_sdl_utils.c
+            - path: ../../LVGL/src/draw/stm32_dma2d/lv_gpu_stm32_dma2d.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_arc.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_blend.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_dither.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_gradient.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_img.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_layer.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_letter.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_line.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_polygon.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_rect.c
+            - path: ../../LVGL/src/draw/sw/lv_draw_sw_transform.c
+            - path: ../../LVGL/src/draw/swm341_dma2d/lv_gpu_swm341_dma2d.c
+            - path: ../../LVGL/src/extra/layouts/flex/lv_flex.c
+            - path: ../../LVGL/src/extra/layouts/grid/lv_grid.c
+            - path: ../../LVGL/src/extra/libs/bmp/lv_bmp.c
+            - path: ../../LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.c
+            - path: ../../LVGL/src/extra/libs/freetype/lv_freetype.c
+            - path: ../../LVGL/src/extra/libs/fsdrv/lv_fs_fatfs.c
+            - path: ../../LVGL/src/extra/libs/fsdrv/lv_fs_littlefs.c
+            - path: ../../LVGL/src/extra/libs/fsdrv/lv_fs_posix.c
+            - path: ../../LVGL/src/extra/libs/fsdrv/lv_fs_stdio.c
+            - path: ../../LVGL/src/extra/libs/fsdrv/lv_fs_win32.c
+            - path: ../../LVGL/src/extra/libs/gif/gifdec.c
+            - path: ../../LVGL/src/extra/libs/gif/lv_gif.c
+            - path: ../../LVGL/src/extra/libs/png/lodepng.c
+            - path: ../../LVGL/src/extra/libs/png/lv_png.c
+            - path: ../../LVGL/src/extra/libs/qrcode/lv_qrcode.c
+            - path: ../../LVGL/src/extra/libs/qrcode/qrcodegen.c
+            - path: ../../LVGL/src/extra/libs/rlottie/lv_rlottie.c
+            - path: ../../LVGL/src/extra/libs/sjpg/lv_sjpg.c
+            - path: ../../LVGL/src/extra/libs/sjpg/tjpgd.c
+            - path: ../../LVGL/src/extra/libs/tiny_ttf/lv_tiny_ttf.c
+            - path: ../../LVGL/src/extra/others/fragment/lv_fragment.c
+            - path: ../../LVGL/src/extra/others/fragment/lv_fragment_manager.c
+            - path: ../../LVGL/src/extra/others/gridnav/lv_gridnav.c
+            - path: ../../LVGL/src/extra/others/ime/lv_ime_pinyin.c
+            - path: ../../LVGL/src/extra/others/imgfont/lv_imgfont.c
+            - path: ../../LVGL/src/extra/others/monkey/lv_monkey.c
+            - path: ../../LVGL/src/extra/others/msg/lv_msg.c
+            - path: ../../LVGL/src/extra/others/snapshot/lv_snapshot.c
+            - path: ../../LVGL/src/extra/themes/basic/lv_theme_basic.c
+            - path: ../../LVGL/src/extra/themes/default/lv_theme_default.c
+            - path: ../../LVGL/src/extra/themes/mono/lv_theme_mono.c
+            - path: ../../LVGL/src/extra/widgets/animimg/lv_animimg.c
+            - path: ../../LVGL/src/extra/widgets/calendar/lv_calendar.c
+            - path: ../../LVGL/src/extra/widgets/calendar/lv_calendar_header_arrow.c
+            - path: ../../LVGL/src/extra/widgets/calendar/lv_calendar_header_dropdown.c
+            - path: ../../LVGL/src/extra/widgets/chart/lv_chart.c
+            - path: ../../LVGL/src/extra/widgets/colorwheel/lv_colorwheel.c
+            - path: ../../LVGL/src/extra/widgets/imgbtn/lv_imgbtn.c
+            - path: ../../LVGL/src/extra/widgets/keyboard/lv_keyboard.c
+            - path: ../../LVGL/src/extra/widgets/led/lv_led.c
+            - path: ../../LVGL/src/extra/widgets/list/lv_list.c
+            - path: ../../LVGL/src/extra/widgets/menu/lv_menu.c
+            - path: ../../LVGL/src/extra/widgets/meter/lv_meter.c
+            - path: ../../LVGL/src/extra/widgets/msgbox/lv_msgbox.c
+            - path: ../../LVGL/src/extra/widgets/span/lv_span.c
+            - path: ../../LVGL/src/extra/widgets/spinbox/lv_spinbox.c
+            - path: ../../LVGL/src/extra/widgets/spinner/lv_spinner.c
+            - path: ../../LVGL/src/extra/widgets/tabview/lv_tabview.c
+            - path: ../../LVGL/src/extra/widgets/tileview/lv_tileview.c
+            - path: ../../LVGL/src/extra/widgets/win/lv_win.c
+            - path: ../../LVGL/src/extra/lv_extra.c
+            - path: ../../LVGL/src/font/lv_font.c
+            - path: ../../LVGL/src/font/lv_font_dejavu_16_persian_hebrew.c
+            - path: ../../LVGL/src/font/lv_font_fmt_txt.c
+            - path: ../../LVGL/src/font/lv_font_loader.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_8.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_10.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_12.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_12_subpx.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_14.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_16.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_18.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_20.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_22.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_24.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_26.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_28.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_28_compressed.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_30.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_32.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_34.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_36.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_38.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_40.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_42.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_44.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_46.c
+            - path: ../../LVGL/src/font/lv_font_montserrat_48.c
+            - path: ../../LVGL/src/font/lv_font_simsun_16_cjk.c
+            - path: ../../LVGL/src/font/lv_font_unscii_8.c
+            - path: ../../LVGL/src/font/lv_font_unscii_16.c
+            - path: ../../LVGL/src/hal/lv_hal_disp.c
+            - path: ../../LVGL/src/hal/lv_hal_indev.c
+            - path: ../../LVGL/src/hal/lv_hal_tick.c
+            - path: ../../LVGL/src/misc/lv_anim.c
+            - path: ../../LVGL/src/misc/lv_anim_timeline.c
+            - path: ../../LVGL/src/misc/lv_area.c
+            - path: ../../LVGL/src/misc/lv_async.c
+            - path: ../../LVGL/src/misc/lv_bidi.c
+            - path: ../../LVGL/src/misc/lv_color.c
+            - path: ../../LVGL/src/misc/lv_fs.c
+            - path: ../../LVGL/src/misc/lv_gc.c
+            - path: ../../LVGL/src/misc/lv_ll.c
+            - path: ../../LVGL/src/misc/lv_log.c
+            - path: ../../LVGL/src/misc/lv_lru.c
+            - path: ../../LVGL/src/misc/lv_math.c
+            - path: ../../LVGL/src/misc/lv_mem.c
+            - path: ../../LVGL/src/misc/lv_printf.c
+            - path: ../../LVGL/src/misc/lv_style.c
+            - path: ../../LVGL/src/misc/lv_style_gen.c
+            - path: ../../LVGL/src/misc/lv_templ.c
+            - path: ../../LVGL/src/misc/lv_timer.c
+            - path: ../../LVGL/src/misc/lv_tlsf.c
+            - path: ../../LVGL/src/misc/lv_txt.c
+            - path: ../../LVGL/src/misc/lv_txt_ap.c
+            - path: ../../LVGL/src/misc/lv_utils.c
+            - path: ../../LVGL/src/widgets/lv_arc.c
+            - path: ../../LVGL/src/widgets/lv_bar.c
+            - path: ../../LVGL/src/widgets/lv_btn.c
+            - path: ../../LVGL/src/widgets/lv_btnmatrix.c
+            - path: ../../LVGL/src/widgets/lv_canvas.c
+            - path: ../../LVGL/src/widgets/lv_checkbox.c
+            - path: ../../LVGL/src/widgets/lv_dropdown.c
+            - path: ../../LVGL/src/widgets/lv_img.c
+            - path: ../../LVGL/src/widgets/lv_label.c
+            - path: ../../LVGL/src/widgets/lv_line.c
+            - path: ../../LVGL/src/widgets/lv_objx_templ.c
+            - path: ../../LVGL/src/widgets/lv_roller.c
+            - path: ../../LVGL/src/widgets/lv_slider.c
+            - path: ../../LVGL/src/widgets/lv_switch.c
+            - path: ../../LVGL/src/widgets/lv_table.c
+            - path: ../../LVGL/src/widgets/lv_textarea.c
+            - path: ../../LVGL/src/draw/lv_draw.c
+            - path: ../../LVGL/src/draw/lv_draw_arc.c
+            - path: ../../LVGL/src/draw/lv_draw_img.c
+            - path: ../../LVGL/src/draw/lv_draw_label.c
+            - path: ../../LVGL/src/draw/lv_draw_layer.c
+            - path: ../../LVGL/src/draw/lv_draw_line.c
+            - path: ../../LVGL/src/draw/lv_draw_mask.c
+            - path: ../../LVGL/src/draw/lv_draw_rect.c
+            - path: ../../LVGL/src/draw/lv_draw_transform.c
+            - path: ../../LVGL/src/draw/lv_draw_triangle.c
+            - path: ../../LVGL/src/draw/lv_img_buf.c
+            - path: ../../LVGL/src/draw/lv_img_cache.c
+            - path: ../../LVGL/src/draw/lv_img_decoder.c
+          folders: []
+    - name: Lgl
+      files: []
+      folders:
+        - name: prot
+          files:
+            - path: ../../LVGL/LVGL_PORT/lv_port_disp.c
+            - path: ../../LVGL/LVGL_PORT/lv_port_fs.c
+            - path: ../../LVGL/LVGL_PORT/lv_port_indev.c
+          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 9db7f9ee25dd09c6475bed960eac39e5
+targets:
+  固件库-工程:
+    cppPreprocessAttrs:
+      defineList:
+        - STM32F40_41xxx
+        - USE_STDPERIPH_DRIVER
+        - LV_CONF_INCLUDE_SIMPLE
+      incList:
+        - ../../User
+        - ../../Libaries/STM32F4xx_StdPeriph_Driver/inc
+        - ../../Libaries/CMSIS/Include
+        - ../../Libaries/CMSIS/Device/ST/STM32F4xx/Include
+        - ../../User/LED
+        - ../../User/key
+        - ../../User/USART
+        - ../../User/FSMC
+        - ../../freeRTOS/include
+        - ../../freeRTOS/portable/RVDS/ARM_CM4F
+        - ../../Hardware/inc
+        - ../../Libaries/STM32F4x7_ETH_Driver/inc
+        - ../../LWIP/arch
+        - ../../LWIP/src/include
+        - ../../LWIP/src/include/ipv4
+        - ../../LWIP
+        - ../../LWIP/src/include/netif
+        - ../../LWIP/src/include/netif/ppp
+        - ../../User/APPs
+        - ../../User/SPI
+        - ../../FatFs
+        - ../../FatFs/USER
+        - ../../User/Command
+        - ../../User/IAP
+        - ../../User/SDIO
+        - ../../User/ESP8266
+        - ../../User/RS485
+        - ../../User/CRC
+        - ../../User/RTC
+        - ../../cJSON
+        - ../../User/Zigbee
+        - ../../LVGL
+        - ../../LVGL/src
+        - ../../LVGL/LVGL_PORT
+        - ../../LVGL/src/core
+        - ../../User/LCD
+        - ../../User/fonts
+        - ../../User/I2C
+        - .cmsis/include
+        - RTE/_固件库-工程
+      libList: []
+    excludeList:
+      - <virtual_root>/STM32F4xx_Stdperiph_Driver/stm32f4xx_dma2d.c
+      - <virtual_root>/STM32F4xx_Stdperiph_Driver/stm32f4xx_fmc.c
+      - <virtual_root>/STM32F4xx_Stdperiph_Driver/stm32f4xx_ltdc.c
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M4
+        floatingPointHardware: single
+        options:
+          version: 4
+          afterBuildTasks:
+            - name: "[Copy linker output for Keil User Commands]"
+              abortAfterFailed: true
+              command: mkdir ${KEIL_OUTPUT_DIR} & copy "${OutDir}\${ProjectName}.axf" "${KEIL_OUTPUT_DIR}\${ProjectName}.axf"
+              disable: false
+            - name: D:\Keil_v5\ARM\ARMCC\bin\fromelf.exe --bin --output ..\..\OBJ\APP.bin ..\..\Output\demo407.axf
+              abortAfterFailed: true
+              command: D:\Keil_v5\ARM\ARMCC\bin\fromelf.exe --bin --output ..\..\OBJ\APP.bin ..\..\Output\demo407.axf
+              disable: false
+            - name: .\crc_tool.bat
+              abortAfterFailed: true
+              command: .\crc_tool.bat
+              disable: false
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            gnu-extensions: true
+            one-elf-section-per-function: true
+            optimization: level-1
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: "0x08000000"
+            rw-base: "0x20000000"
+            xo-base: ""
+        scatterFilePath: ../../Output/demo407.sct
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x20000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x10000"
+                startAddr: "0x10000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x100000"
+                startAddr: "0x8000000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: true
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: cmsis-dap-v1
+        target: stm32f4x
+    uploader: OpenOCD

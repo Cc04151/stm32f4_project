@@ -1,0 +1,17 @@
+..\..\output\ffunicode.o: ..\..\FatFs\option\ffunicode.c
+..\..\output\ffunicode.o: ..\..\FatFs\ff.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\FreeRTOS.h
+..\..\output\ffunicode.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\ffunicode.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\ffunicode.o: ..\..\User\FreeRTOSConfig.h
+..\..\output\ffunicode.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\projdefs.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\portable.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\deprecated_definitions.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\portable\RVDS\ARM_CM4F\portmacro.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\mpu_wrappers.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\task.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\list.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\semphr.h
+..\..\output\ffunicode.o: ..\..\freeRTOS\include\queue.h
+..\..\output\ffunicode.o: ..\..\FatFs\ffconf.h

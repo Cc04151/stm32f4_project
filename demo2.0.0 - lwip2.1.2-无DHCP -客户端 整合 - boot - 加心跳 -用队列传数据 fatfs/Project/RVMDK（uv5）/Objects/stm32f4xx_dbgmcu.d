@@ -1,0 +1,35 @@
+./objects/stm32f4xx_dbgmcu.o: \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\src\stm32f4xx_dbgmcu.c \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dbgmcu.h \
+  ..\..\Libaries\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h \
+  ..\..\Libaries\CMSIS\Include\core_cm4.h \
+  ..\..\Libaries\CMSIS\Include\core_cmInstr.h \
+  ..\..\Libaries\CMSIS\Include\core_cmFunc.h \
+  ..\..\Libaries\CMSIS\Include\core_cmSimd.h \
+  ..\..\Libaries\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h \
+  ..\..\User\stm32f4xx_conf.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_adc.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_crc.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dma.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_exti.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_flash.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_gpio.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_i2c.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_iwdg.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_pwr.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rcc.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rtc.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_sdio.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_spi.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_syscfg.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_tim.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_usart.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_wwdg.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\misc.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_cryp.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_hash.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_rng.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_can.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dac.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_dcmi.h \
+  ..\..\Libaries\STM32F4xx_StdPeriph_Driver\inc\stm32f4xx_fsmc.h

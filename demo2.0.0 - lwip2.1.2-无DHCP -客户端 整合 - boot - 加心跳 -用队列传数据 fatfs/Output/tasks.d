@@ -1,0 +1,17 @@
+..\..\output\tasks.o: ..\..\freeRTOS\src\tasks.c
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\FreeRTOS.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\tasks.o: ..\..\User\FreeRTOSConfig.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\projdefs.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\portable.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\deprecated_definitions.h
+..\..\output\tasks.o: ..\..\freeRTOS\portable\RVDS\ARM_CM4F\portmacro.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\mpu_wrappers.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\task.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\list.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\timers.h
+..\..\output\tasks.o: ..\..\freeRTOS\include\StackMacros.h

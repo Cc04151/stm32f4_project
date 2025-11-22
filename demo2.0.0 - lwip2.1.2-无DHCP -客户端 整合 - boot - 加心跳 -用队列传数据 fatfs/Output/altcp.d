@@ -1,0 +1,13 @@
+..\..\output\altcp.o: ..\..\LWIP\src\core\altcp.c
+..\..\output\altcp.o: ..\..\LWIP\src\include\lwip/opt.h
+..\..\output\altcp.o: ..\..\LWIP\lwipopts.h
+..\..\output\altcp.o: ..\..\LWIP\src\include\lwip/debug.h
+..\..\output\altcp.o: ..\..\LWIP\src\include\lwip/arch.h
+..\..\output\altcp.o: ..\..\LWIP\arch/cc.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\inttypes.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+..\..\output\altcp.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+..\..\output\altcp.o: ..\..\LWIP\src\include\lwip/opt.h

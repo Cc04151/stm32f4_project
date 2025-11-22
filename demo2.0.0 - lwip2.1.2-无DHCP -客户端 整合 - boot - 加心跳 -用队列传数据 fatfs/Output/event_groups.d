@@ -1,0 +1,16 @@
+..\..\output\event_groups.o: ..\..\freeRTOS\src\event_groups.c
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\FreeRTOS.h
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\event_groups.o: ..\..\User\FreeRTOSConfig.h
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\projdefs.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\portable.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\deprecated_definitions.h
+..\..\output\event_groups.o: ..\..\freeRTOS\portable\RVDS\ARM_CM4F\portmacro.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\mpu_wrappers.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\task.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\list.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\timers.h
+..\..\output\event_groups.o: ..\..\freeRTOS\include\event_groups.h
